@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "docker:up": "docker-compose up --build",
+    "docker:stop": "docker-compose down",
+    "docker:push": "docker-compose push"
   },
   "keywords": [],
   "author": "",
