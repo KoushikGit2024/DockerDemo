@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: ./backend
+    image: chidanand013/echo-backend:latest
+    ports:
+      - "5000:5000"
+    networks:
+      - echo-network
+
+  frontend:
+    build: ./frontend
+    image: chidanand013/echo-frontend:latest
+    ports:
+      - "3000:3000"
+    networks:
+      - echo-network
+    depends_on:
+      - backend
+
+networks:
+  echo-network:
+    driver: bridge
